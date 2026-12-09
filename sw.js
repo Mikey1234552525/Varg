@@ -1,5 +1,5 @@
 // Service worker : réseau d'abord, pour que les mises à jour du site s'affichent toujours
-const C='varg-v1';
+const C='varg-v2';
 self.addEventListener('install',()=>self.skipWaiting());
 self.addEventListener('activate',e=>e.waitUntil(clients.claim()));
 self.addEventListener('fetch',e=>{
